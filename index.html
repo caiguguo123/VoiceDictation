@@ -47,8 +47,8 @@
 
                 // 服务接口认证信息 注：APISecret 和 APIKey 的长度都差不多，请要填错哦，！
                 APPID: 'a68423b0',
-                APISecret: 'NDNiYmY0ZDBmNmM4ZThkMDFiNWU3YjEy', 
-                APIKey: '48d508cf576f4255f7f33b45edc190a7',
+                APISecret: 'NDN4ZThkMDFiNWU3YjEy', 
+                APIKey: '',
                 // 注：要获取以上3个参数，请到迅飞开放平台：https://www.xfyun.cn/services/voicedictation 【注：这是我的迅飞语音听写（流式版）每天服务量500（也就是调500次），如果你需求里大请购买服务量：https://www.xfyun.cn/services/voicedictation?target=price】
 
                 // webSocket请求地址 非必传参数，默认为：wss://iat-api.xfyun.cn/v2/iat
@@ -58,8 +58,7 @@
                 onWillStatusChange: function (oldStatus, newStatus) {
                     //可以在这里进行页面中一些交互逻辑处理：注：倒计时（语音听写只有60s）,录音的动画，按钮交互等！
                     fixedBox.style.display = 'block';
-                },
-                onTextChange: function (text) {
+                  onTextChange: function (text) {
                     //监听识别结果的变化
                     voiceTxt.value = text;
                     fixedTxt.innerText = text;
